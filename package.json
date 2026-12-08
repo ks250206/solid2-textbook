@@ -1,0 +1,33 @@
+{
+  "name": "solid2-textbook",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "demo:dev": "vite --config example/vite.config.ts",
+    "check": "tsc --noEmit -p example/tsconfig.json && node --test example/src/*.test.ts",
+    "build": "astro build && vite build --config example/vite.config.ts",
+    "preview": "astro preview",
+    "check:links": "node scripts/check-links.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@astrojs/starlight": "0.43.2",
+    "@solidjs/router": "2.0.1",
+    "@solidjs/web": "2.0.5",
+    "astro": "7.4.14",
+    "sharp": "0.34.5",
+    "solid-js": "2.0.5"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@solidjs/vite-plugin": "3.0.1",
+    "@types/node": "^24.0.0",
+    "typescript": "5.9.3",
+    "vite": "8.4.1"
+  }
+}
